@@ -1,0 +1,8 @@
+# Compiled build outputs
+Debug/
+Release/
+
+# Machine-specific debug & IDE settings
+*.launch
+.settings/
+.metadata/
